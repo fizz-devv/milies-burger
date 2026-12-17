@@ -72,16 +72,6 @@ export default function RootLayout({
         />
       </head>
       <body className="flex min-h-screen flex-col bg-cream font-sans text-ink antialiased selection:bg-bun-soft selection:text-navy">
-        <div
-          role="note"
-          className="bg-navy px-4 py-1.5 text-center text-[11px] leading-snug text-cream/85"
-        >
-          <span className="font-bold text-bun-soft">
-            Maquette de refonte sur-mesure
-          </span>{" "}
-          — carte officielle, planning &amp; vraies photos de {TRUCK.name} (à
-          valider avec {TRUCK.manager}).
-        </div>
         <Header />
         <div className="flex flex-1 flex-col">{children}</div>
         <Footer />
