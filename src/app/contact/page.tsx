@@ -66,13 +66,13 @@ export default function ContactPage() {
                   href={TRUCK.links.googleMapsHq}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-cream/25 bg-navy-soft px-5 py-3.5 text-xs font-bold uppercase tracking-wider text-cream transition-colors hover:border-bun-soft"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-cream/25 bg-navy-soft px-4 py-3.5 text-center text-xs font-bold uppercase tracking-wider text-cream transition-colors hover:border-bun-soft"
                 >
                   <Navigation
                     className="h-4 w-4 shrink-0 text-bun-soft"
                     aria-hidden="true"
                   />
-                  <span>Itinéraire Google Maps (Siège Nantes)</span>
+                  <span>Itinéraire Google Maps · Siège</span>
                 </a>
               </div>
 

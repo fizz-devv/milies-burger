@@ -92,36 +92,25 @@ export default function HomePage() {
 
             {/* Double cadre photo authentique : camion bleu + burger artisanal */}
             <div className="grid grid-cols-12 gap-3.5 lg:col-span-6">
-              <div className="relative col-span-12 aspect-[16/11] overflow-hidden rounded-2xl border-2 border-navy/15 bg-navy shadow-sm sm:col-span-7 sm:aspect-[4/5]">
+              <div className="relative col-span-7 aspect-[4/5] overflow-hidden rounded-2xl border-2 border-navy/15 bg-navy shadow-sm">
                 <Image
                   src="/images/camion-nantes.jpg"
                   alt={`Le food-truck bleu ${TRUCK.name} installé en tournée à Nantes`}
                   fill
                   priority
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 58vw, 32vw"
+                  sizes="(max-width: 640px) 58vw, (max-width: 1024px) 58vw, 32vw"
                   className="object-cover object-center"
                 />
               </div>
-              <div className="col-span-12 grid grid-cols-2 gap-3.5 sm:col-span-5 sm:grid-cols-1">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border-2 border-navy/15 bg-navy shadow-sm sm:aspect-auto sm:h-full">
-                  <Image
-                    src="/images/burger-quinzaine.jpg"
-                    alt={`Burger de la Quinzaine artisanal sur pain boulanger aux graines — ${TRUCK.name}`}
-                    fill
-                    priority
-                    sizes="(max-width: 640px) 50vw, 22vw"
-                    className="object-cover object-center"
-                  />
-                </div>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border-2 border-navy/15 bg-navy shadow-sm sm:hidden">
-                  <Image
-                    src="/images/formule-comptoir.jpg"
-                    alt={`Burger, salade gourmande et desserts maison au comptoir ${TRUCK.name}`}
-                    fill
-                    sizes="50vw"
-                    className="object-cover object-center"
-                  />
-                </div>
+              <div className="relative col-span-5 aspect-[4/5] overflow-hidden rounded-2xl border-2 border-navy/15 bg-navy shadow-sm sm:aspect-auto sm:h-full">
+                <Image
+                  src="/images/burger-quinzaine.jpg"
+                  alt={`Burger de la Quinzaine artisanal sur pain boulanger aux graines — ${TRUCK.name}`}
+                  fill
+                  priority
+                  sizes="(max-width: 640px) 42vw, 22vw"
+                  className="object-cover object-center"
+                />
               </div>
             </div>
           </div>
@@ -159,18 +148,18 @@ export default function HomePage() {
       {/* Bloc 3 — Savoir-faire & Boulangerie partenaire locale */}
       <section className="bg-cream py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-8 overflow-hidden rounded-3xl border border-border-warm bg-parchment/60 lg:grid-cols-12">
-            <div className="relative aspect-[16/10] w-full bg-navy lg:col-span-5 lg:aspect-auto lg:h-full lg:min-h-[340px]">
+          <div className="grid items-center overflow-hidden rounded-3xl border border-border-warm bg-parchment/60 lg:grid-cols-12">
+            <div className="relative aspect-[3/2] w-full bg-navy lg:col-span-6">
               <Image
                 src="/images/boulangerie-confiture-de-lait.jpg"
                 alt={`Véronica et Cyrille de la boulangerie Confiture de Lait à Nantes avec les pains burgers de ${TRUCK.name}`}
                 fill
-                sizes="(max-width: 1024px) 100vw, 42vw"
-                className="object-cover object-top"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover object-center"
               />
             </div>
 
-            <div className="p-6 sm:p-8 lg:col-span-7 lg:p-10">
+            <div className="p-6 sm:p-8 lg:col-span-6 lg:p-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-crimson">
                 {TRUCK.experienceYears} ans de restauration · Fait maison
               </p>
